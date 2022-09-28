@@ -19,3 +19,12 @@ UPDATE | /api/users/{id} | user(1) without id | user (1) |
 <!--EndFragment-->
 </body>
 </html>
+
+Request Body and Response Formats
+(1) User format (don’t provide ID, for POST)
+ {
+    "age": Number,
+    "name": String,
+    "gender": String [“male” | “Female”],
+    "email": String (email)
+  }
