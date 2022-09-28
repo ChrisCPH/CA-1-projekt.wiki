@@ -1,14 +1,20 @@
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d78c50b9-7fff-88b5-4d7f-044cfd9b19f0"><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment-->
 
 Method | URL | Request Body (JSON) | Response (JSON) | Error (e)
 -- | -- | -- | -- | --
-GET | /api/users |   | [user, user, ...](1) |  
-GET | /api/users/{id}   Id: A user ID |   | user (1) | (e1)
-POST | /api/users | user(1) without id |   | (e2)
-UPDATE | /api/users/{id} | user(1) without id | user (1) |  
+GET | /api/persons |   | [person, person, ...] |  
+GET | /api/persons/{id} | Id: A person ID | person | (e1)
+POST | /api/persons | person(1) without id | person | (e2)
+PUT | /api/persons/{id} | Id: A person ID | person | (e2)
+GET | /api/persons/phone/{phoneNumber} | PhoneNumber: A PhoneNumber | person | (e1)
+GET | /api/persons/city | cityInfo(2) | [person, person, ...] | (e1)
+GET | /api/persons/hobby/{hobbyId} | HobbyId: A hobby id | [person, person, ...] | (e1)
+GET | /api/persons/hobby/{hobbyId}/count | HobbyId: A hobby id | count of persons | (e1)
+GET | /api/cities |   | [cityInfo, cityInfo, ... ](2) | (e1)
+DELETE | /api/address/{id} | AddressId: An address id |   | (e1)
 
-</div></b><!--EndFragment-->
+<!--EndFragment-->
 </body>
 </html>
