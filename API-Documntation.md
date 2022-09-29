@@ -45,3 +45,10 @@ Request Body and Response Formats
   }
 }
 ```
+
+### Errors
+(e) All errors are reported using this format (with the HTTP-status code matching the number)
+{ status : statusCode, "msg": "Explains the problem" }
+
+(e1) :{ status : 404, "msg": "No content found for this request" }
+(e2) :{ status : 400, "msg": "Field ‘xxx’ is required" } (for example, no name provided)
