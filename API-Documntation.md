@@ -20,13 +20,13 @@ UPDATE | /api/users/{id} | user(1) without id | user (1) |
 </body>
 </html>
 
-## H2
+## Request Body and Response Formats
 
 
 Request Body and Response Formats
 (1) Person format (don’t provide ID, for POST)
 
-{
+```{
   "firstName": String,
   "lastName": String
   "email": String (email)
@@ -43,3 +43,4 @@ Request Body and Response Formats
     }
   }
 }
+```
