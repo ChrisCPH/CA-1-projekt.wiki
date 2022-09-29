@@ -1,5 +1,5 @@
 Group: Lyngby Gruppe I
-Members: Christoffer, Alexander
+Members: Christoffer, Alexander og Jonathan
 
 Phase one: Startcode setup + CI pipeline + JPA + Facade + facade test (Tuesday-Friday): 
 * Who was active during this sprint?
