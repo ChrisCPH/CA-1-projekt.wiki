@@ -26,7 +26,8 @@ UPDATE | /api/users/{id} | user(1) without id | user (1) |
 Request Body and Response Formats
 (1) Person format (don’t provide ID, for POST)
 
-```{
+```
+{
   "firstName": String,
   "lastName": String
   "email": String (email)
