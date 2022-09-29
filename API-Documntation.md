@@ -14,7 +14,7 @@ GET | /api/persons/hobby/{hobbyId} | HobbyId: A hobby id | [person, person, ...]
 GET | /api/persons/hobby/{hobbyId}/count | HobbyId: A hobby id | count of persons | (e1)
 GET | /api/cities |   | [cityInfo, cityInfo, ... ](2) | (e1)
 DELETE | /api/address/{id} | AddressId: An address id |   | (e1)
-UPDATE | /api/users/{id} | user(1) without id | user (1) |
+UPDATE | /api/persons/{id} | person(1) without id | person |
 
 <!--EndFragment-->
 </body>
